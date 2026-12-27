@@ -932,3 +932,21 @@ return {
   "žuto": L("yellow", ["yellow"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "kasnim": { en: "I'm late", match: ["i'm late"] },
+  "autobusu": { en: "(on) the bus", match: ["the bus"] },
+  "kafiću": { en: "(in) a café", match: ["café"] },
+  "idi": { en: "go!", match: ["go"] },
+  "pijacu": { en: "(to) the market", match: ["the market"] },
+  "trebaju": { en: "are needed (trebaju nam: we need)", match: [] },
+  "mleko": { en: "milk", match: ["milk"] },
+  "jaja": { en: "eggs", match: ["eggs"] },
+  "kupiš": { en: "(don't) buy", match: ["buy"] },
+  "pij": { en: "drink!", match: ["drink"] },
+  "spavaj": { en: "sleep!", match: ["sleep"] },
+  "rekla": { en: "(she) said", match: ["said"] },
+  "čovek": { en: "a man, a person", match: ["a man"] },
+  "rekao": { en: "(he) said", match: ["said"] },
+});

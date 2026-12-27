@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 866 recorded so far.
+For a woman: these are the forms a woman says. 0 of 898 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1056,3 +1056,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `9936918d6f` | Волим те, Љиљана. | VO-leem teh, LYEE-lya-na. | example for љ њ: I love you, Ljiljana. |  |
 | `56fb89aad4` | пекара | peh-KA-ra | name of а = a (letter) |  |
 | `af7074764b` | Апотека је ту. | a-po-TEH-ka yeh too. | example for а = a: The pharmacy is here. |  |
+
+## Short texts
+
+| File name | Serbian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `6626fc9aaa` | otvoreno | o-TVO-reh-no | Signs in town: Open |  |
+| `209173cb24` | danas zatvoreno | DA-nas za-TVO-reh-no | Signs in town: Closed today |  |
+| `23ff97f0ff` | toalet | TO-a-let | Signs in town: Toilet |  |
+| `eff1a0f1ec` | apoteka | a-po-TEH-ka | Signs in town: Pharmacy |  |
+| `fc3953cae0` | dobar dan! zovem se Jelena. | DO-bar dan! ZO-vem seh YEH-leh-na. | Jelena introduces herself: Hello! My name is Jelena. |  |
+| `4317a91420` | živim u Beogradu. | ZHEE-veem oo BEH-o-gra-doo. | Jelena introduces herself: I live in Belgrade. |  |
+| `ecf52cfaad` | imam trideset godina i učiteljica sam. | EE-mam TREE-deh-set GO-dee-na ee oo-chee-TEH-lyee-tsa sam. | Jelena introduces herself: I'm thirty, and I'm a teacher. |  |
+| `752e2c9529` | udata sam i imam dvoje dece. | OO-da-ta sam ee EE-mam DVO-yeh DEH-tseh. | Jelena introduces herself: I'm married and I have two children. |  |
+| `12eebe5aa1` | volim muziku. | VO-leem MOO-zee-koo. | Jelena introduces herself: I like music. |  |
+| `84b01e60f3` | idi na pijacu, molim te. | EE-dee na PEE-ya-tsoo, MO-leem teh. | A shopping list: Please go to the market. |  |
+| `5291ce2489` | trebaju nam hleb, mleko i jaja. | TREH-ba-yoo nam hleb, MLEH-ko ee YA-ya. | A shopping list: We need bread, milk and eggs. |  |
+| `901b315e0a` | i kilogram paradajza. | ee KEE-lo-gram pa-ra-DIGH-za. | A shopping list: And a kilo of tomatoes. |  |
+| `72d3db1f6f` | nemoj da kupiš ribu: previše je skupa. | NEH-moy da KOO-peesh REE-boo: preh-VEE-sheh yeh SKOO-pa. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `25db8988ac` | hvala! vidimo se uveče. | HVA-la! VEE-dee-mo seh OO-veh-cheh. | A shopping list: Thank you! See you this evening. |  |
+| `8c7639b894` | zdravo! sada sam u Novom Sadu. | ZDRA-vo! SA-da sam oo NO-vom SA-doo. | A message from Novi Sad: Hi! I'm in Novi Sad now. |  |
+| `3ece002acb` | prvi put sam ovde i baš je lepo. | PER-vee poot sam OV-deh ee bash yeh LEH-po. | A message from Novi Sad: This is my first time here, and it's very beautiful. |  |
+| `eb4541b2ea` | juče sam išla u muzej. | YOO-cheh sam EE-shla oo MOO-zay. | A message from Novi Sad: Yesterday I went to the museum. |  |
+| `5c53ca0605` | hrana je baš ukusna i jeftina je. | HRA-na yeh bash OO-koos-na ee YEF-tee-na yeh. | A message from Novi Sad: The food is very good, and it's cheap. |  |
+| `2a1a16e3db` | sutra će padati kiša, zato ostajem u hotelu. | SOO-tra cheh PA-da-tee KEE-sha, ZA-to O-sta-yem oo ho-TEH-loo. | A message from Novi Sad: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `f83a992d90` | nedostaješ mi! | neh-DO-sta-yesh mee! | A message from Novi Sad: I miss you! |  |
+| `2d86b79c0d` | zdravo, dušo! kako si danas? | ZDRA-vo, DOO-sho! KA-ko see DA-nas? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `a8ab8c4e61` | mama kaže da imaš temperaturu. | MA-ma KA-zheh da EE-mash TEM-peh-ra-too-roo. | A message from Grandma: Your mum says you have a fever. |  |
+| `1b73997e2f` | pij čaj i puno spavaj. | pee chigh ee POO-no SPA-vigh. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `a1a275336b` | nemoj sutra da ideš na posao. | NEH-moy SOO-tra da EE-desh na PO-sa-o. | A message from Grandma: Don't go to work tomorrow. |  |
+| `27a684e7c9` | molim se za tebe. | MO-leem seh za TEH-beh. | A message from Grandma: I'm praying for you. |  |
+| `a25474c61c` | brzo ozdravi! Bog te blagoslovio! | BER-zo oz-DRA-vee! bog teh bla-GO-slo-vee-o! | A message from Grandma: Get well soon. God bless you! |  |
+| `2de3f37d1c` | jednog dana Ana je išla na pijacu. | YED-nog DA-na A-na yeh EE-shla na PEE-ya-tsoo. | The lost wallet: One day Ana went to the market. |  |
+| `d2d0c03328` | odjednom je rekla: "gde je moj novčanik?" | o-DYED-nom yeh REH-kla: "gdeh yeh moy nov-CHA-neek?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `e74a61f3ea` | bila je jako zabrinuta. | BEE-la yeh YA-ko ZA-bree-noo-ta. | The lost wallet: She was very worried. |  |
+| `824770fdc9` | jedan čovek je rekao: "da li je ovo vaš novčanik?" | YEH-dan CHO-vek yeh REH-ka-o: "da lee yeh O-vo vash nov-CHA-neek?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `246c8b3dc2` | "da! hvala!" rekla je Ana. | "da! HVA-la!" REH-kla yeh A-na. | The lost wallet: “Yes! Thank you!” said Ana. |  |
+| `0052d5e6e6` | na kraju je bila srećna. "hvala Bogu!" | na KRA-yoo yeh BEE-la SRECH-na. "HVA-la BO-goo!" | The lost wallet: In the end she was happy. “Thank God!” |  |
